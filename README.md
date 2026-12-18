@@ -22,7 +22,8 @@ Scams that target Nigerians, such as fake bank "fraud desk" calls and fake trans
 1. **The bank calls.** You are the account holder. A fake fraud officer wants the one-time code from your SMS.
 2. **The buyer already paid.** You are a seller. A fake buyer shows a fake receipt and pushes you to release the item.
 3. **The investment site calls.** You put money into a high-return website. A fake support agent says you can withdraw, but only after paying a "clearance fee".
-4. **Surprise me.** A random one of the above.
+4. **A friend asks for money.** Someone on a new number says it is a friend whose phone was stolen or whose account was hacked, and needs money urgently.
+5. **Surprise me.** A random one of the above.
 
 The bank is fictional ("Crestline Bank"). Nothing here is connected to a real bank or payment app.
 
